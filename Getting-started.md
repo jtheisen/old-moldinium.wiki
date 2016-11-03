@@ -114,4 +114,4 @@ it can serve as a proper replacement for `ObservableCollection<T>`s.
 More
 ====
 
-If you have any problems or suggestions, please drop me a ticket.
+I will produce more documentation in the future, but in the meantime, if you have any problems or suggestions, please drop me a ticket.

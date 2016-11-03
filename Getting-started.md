@@ -29,7 +29,7 @@ archetypes, you can't instantiate your models by using your own constructors, an
 archetypes can't have any constructors safe the default one.
 
 Creating models is done by calling `Models.Create<MyModel>()`, which returns a
-new instance of a class derived by your `MyModel` archetype.
+new instance of a class derived from your `MyModel` archetype.
 
 Dependency Tracking
 ===================

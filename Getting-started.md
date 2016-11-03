@@ -13,7 +13,7 @@ Mark your assembly for model creation by putting this line in your `AssemblyInfo
 [assembly: IronStone.Moldinium.MoldiniumArchetypes]
 ```
 
-Then, if you're impatient, just look at this sample.
+Then, if you're impatient, just look at [this sample](https://github.com/jtheisen/moldinium/blob/master/SampleApp/CartEditorModels.cs) as a starting point. It's largely Knockout's [Cart Editor sample](http://knockoutjs.com/examples/cartEditor.html) migrated to C# with Moldinium.
 
 Archetypes
 ==========

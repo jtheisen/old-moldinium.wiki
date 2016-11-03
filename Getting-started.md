@@ -110,3 +110,8 @@ Now `Sum` stays updated even if the collection in `Items` is modified.
 
 `WatchableList<T>` also implements `INotifyCollectionChanged` so that
 it can serve as a proper replacement for `ObservableCollection<T>`s.
+
+More
+====
+
+If you have any problems or suggestions, please drop me a ticket.
